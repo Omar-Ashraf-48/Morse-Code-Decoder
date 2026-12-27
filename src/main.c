@@ -272,7 +272,7 @@ int main () {
     // Configure PA0 as an input pull down
     IOPA_CRL    &= ~(0xFU  << 0);
     IOPA_CRL    |=  (0x8U  << 0);
-    IOPA_ODR    &=  ( 1U   << 0);
+    IOPA_ODR    &= ~(1U   << 0);
 
     // the default I2C pins is PB6 as SCK and PB7 as SDA
     //refer to RM0008 page 181 on I2C1 alternate function remapping
