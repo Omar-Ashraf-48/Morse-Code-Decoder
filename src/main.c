@@ -235,7 +235,8 @@ char decodeLetter ( letterLookUpTable_e letter ) {
         case SPACE:
             return ('Z'+1);
         case DELETE:
-            wordBuffer[currentWordIndex-1] = (char)('Z'+1);
+            if (currentWordIndex == 0) break;
+wordBuffer[currentWordIndex-1] = (char)('Z'+1);
             currentWordIndex--;
             code = 0;
             currentCode = 0;
