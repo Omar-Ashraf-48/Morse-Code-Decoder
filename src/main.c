@@ -280,7 +280,7 @@ int main () {
     IOPB_CRL    &= ~(0xFFU << 24);  // clear configuration for PB6 and 7
     IOPB_CRL    |=  (0xEEU << 24);  // configure PB6 and 7 as open drain alternate function
 
-    //configure PB8 to AFIO output push/pull
+    //configure PB9 to AFIO output push/pull
     IOPB_CRH    &= ~(0xFU << 4);  
     IOPB_CRH    |=  (10U << 4); 
 
@@ -310,7 +310,7 @@ int main () {
     // TIM4 is responsable for PWM the speaker
     TIM4_PSC = 7;              // 1098 in decimal
     TIM4_ARR = 999;            // 65535 in decimal
-    TIM4_CCR4 = 500;           // selecting a near 20% duty cycle
+    TIM4_CCR4 = 500;           // selecting a near 50% duty cycle
     TIM4_CCMR2 = 0x6000;       // CH4: PWM mode 1, no preload
     TIM4_CCER  = (1U << 12);   // enable CH4
     
